@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material Tailwind</title>
+    <link rel="stylesheet" href="./fonts/css/all.min.css">
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+
+<body>
+    <header>
+        <nav class="fixed w-full ">
+            <div class="font-sans w-full m-0">
+                <div class="bg-white opacity-[95%]">
+                    <div class="container mx-auto px-4">
+                        <div class="flex items-center justify-around py-4">
+                            <div>
+                                <h1 class="font-bold text-blueGray text-lg">Material Tailwind</h1>
+                            </div>
+
+                            <div class="hidden sm:flex sm:items-center">
+                                <a href="#" class="text-darkGray text-md font-semibold mr-9">
+                                    <i class="fa-solid fa-folder-open"></i>
+                                    Page</a>
+                                <a href="#" class="text-darkGray text-md font-semibold mr-9">
+                                    <i class="fa-solid fa-circle-user"></i>
+                                    Account</a>
+                                <a href="#" class="text-darkGray text-md font-semibold mr-9">
+                                    <i class="fa-solid fa-file"></i>
+                                    Docs</a>
+                            </div>
+
+                            <div class="hidden sm:flex sm:items-center">
+                                <a href="#"
+                                    class="text-darkGray text-xs font-bold mr-4 hover:bg-[#E8E8E8] duration-400 border border-transparent px-4 py-2 rounded-lg">SIGN
+                                    IN</a>
+                                <a href="#"
+                                    class="text-white bg-darkGray text-sm font-bold border border-transparent px-4 py-2 rounded-lg hover:shadow-lg hover:shadow-gray-900/20 ">BLOCKS</a>
+                            </div>
+
+                            <div class="sm:hidden cursor-pointer" id="mobile-menu-btn">
+
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-darkGray"
+                                    viewBox="0 0 24 24">
+
+                                    <path fill="currentColor"
+                                        d="M12.9499909,17 C12.7183558,18.1411202 11.709479,19 10.5,19 C9.29052104,19 8.28164422,18.1411202 8.05000906,17 L3.5,17 C3.22385763,17 3,16.7761424 3,16.5 C3,16.2238576 3.22385763,16 3.5,16 L8.05000906,16 C8.28164422,14.8588798 9.29052104,14 10.5,14 C11.709479,14 12.7183558,14.8588798 12.9499909,16 L20.5,16 C20.7761424,16 21,16.2238576 21,16.5 C21,16.7761424 20.7761424,17 20.5,17 L12.9499909,17 Z M18.9499909,12 C18.7183558,13.1411202 17.709479,14 16.5,14 C15.290521,14 14.2816442,13.1411202 14.0500091,12 L3.5,12 C3.22385763,12 3,11.7761424 3,11.5 C3,11.2238576 3.22385763,11 3.5,11 L14.0500091,11 C14.2816442,9.85887984 15.290521,9 16.5,9 C17.709479,9 18.7183558,9.85887984 18.9499909,11 L20.5,11 C20.7761424,11 21,11.2238576 21,11.5 C21,11.7761424 20.7761424,12 20.5,12 L18.9499909,12 Z M9.94999094,7 C9.71835578,8.14112016 8.70947896,9 7.5,9 C6.29052104,9 5.28164422,8.14112016 5.05000906,7 L3.5,7 C3.22385763,7 3,6.77614237 3,6.5 C3,6.22385763 3.22385763,6 3.5,6 L5.05000906,6 C5.28164422,4.85887984 6.29052104,4 7.5,4 C8.70947896,4 9.71835578,4.85887984 9.94999094,6 L20.5,6 C20.7761424,6 21,6.22385763 21,6.5 C21,6.77614237 20.7761424,7 20.5,7 L9.94999094,7 Z M7.5,8 C8.32842712,8 9,7.32842712 9,6.5 C9,5.67157288 8.32842712,5 7.5,5 C6.67157288,5 6,5.67157288 6,6.5 C6,7.32842712 6.67157288,8 7.5,8 Z M16.5,13 C17.3284271,13 18,12.3284271 18,11.5 C18,10.6715729 17.3284271,10 16.5,10 C15.6715729,10 15,10.6715729 15,11.5 C15,12.3284271 15.6715729,13 16.5,13 Z M10.5,18 C11.3284271,18 12,17.3284271 12,16.5 C12,15.6715729 11.3284271,15 10.5,15 C9.67157288,15 9,15.6715729 9,16.5 C9,17.3284271 9.67157288,18 10.5,18 Z" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div id="mobile-menu" class="hidden sm:hidden bg-white border-t-2 py-2">
+                            <div class="flex flex-col">
+                                <a href="#" class="text-darkGray text-md font-semibold mb-1">
+                                    <i class="fa-solid fa-folder-open"></i>
+                                    Page
+                                </a>
+                                <a href="#" class="text-darkGray text-md font-semibold mb-1">
+                                    <i class="fa-solid fa-circle-user"></i>
+                                    Account
+                                </a>
+                                <a href="" class="text-darkGray text-md font-semibold mb-1">
+                                    <i class="fa-solid fa-file"></i>
+                                    Docs
+                                </a>
+                                <div class="flex justify-between items-center border-t-2 pt-2">
+                                    <a href=""
+                                        class="text-darkGray text-xs font-bold mr-4 hover:bg-[#E8E8E8] duration-400 border border-transparent px-4 py-2 rounded-lg">SIGN
+                                        IN</a>
+                                    <a href=""
+                                        class="text-white bg-darkGray text-sm font-bold border border-transparent px-4 py-2 rounded-lg hover:shadow-lg hover:shadow-gray-900/20">BLOCKS</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="container pt-12 ps-20 pb-12 mb-12">
+        <div class="flex flex-col-reverse lg:flex-row md:flex-col-reverse sm:flex-col-reverse pt-20">
+            <div class="w-full flex flex-col gap-10 pt-20">
+                <h2 class="text-xl font-bold text-blueGray sm:text-xl md:text-3xl lg:text-4xl xl:text-5xl">Welcome to my
+                    Web
+                    Development Portofolio!</h2>
+                <p class="text-gray-400 font-semibold text-lg">I'm Lily Smith, a passionate web developer based in USA.
+                    <br> Here, you'll get a glimpse of my journey in the world of web <br> development, where creativity
+                    meets functionality.
+                </p>
+
+                <div class="bg-white flex flex-col lg:flex-row">
+                    <div class="relative bg-inherit">
+                        <input type="text" id="username" name="username"
+                            class="peer bg-transparent h-10 max-w-96 rounded-lg text-darkGray placeholder-transparent ring-1 px-2 ring-darkGray focus:ring-darkGray focus:outline-none "
+                            placeholder="Type inside me" /><label for="username"
+                            class="absolute cursor-text left-0 -top-3 text-sm text-gray-500 bg-inherit mx-1 px-1 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-500 peer-placeholder-shown:top-2 peer-focus:-top-3 peer-focus:text-darkGray peer-focus:text-sm transition-all">Type
+                            inside me</label>
+                    </div>
+                    <a href=""
+                        class="lg:ml-5 ml-0 max-w-36 mt-2 lg:mt-0 text-white bg-darkGray text-sm font-semibold border border-transparent px-4 py-2 rounded-lg hover:shadow-lg hover:shadow-gray-900/20">REQUIRE
+                        OFFER</a>
+                </div>
+                <span class="text-gray-400">Raed my <a href="" class="underline underline-offset-3 ">terms and
+                        conditions</a></span>
+            </div>
+            <div class="w-full text-center ">
+                <img src="./images/image-7.svg" class="border-transparent rounded-2xl mx-auto object-cover h-[36rem]"
+                    alt="">
+            </div>
+        </div>
+        <div
+            class="fixed bottom-5 right-5 fixedIcon px-2 border border-transparent rounded-md z-50 bg-white opacity-100 flex py-2">
+            <img src="./images/favicon.png" class="size-6" alt="">
+            <h5 class="font-semibold text-xs">MADE WITH MATERIAL TAILWIND</h5>
+        </div>
+    </main>
+    <section class="p-20 gallery">
+        <div class="container px-8 ">
+            <h3 class="font-bold text-center  mb-8">
+                My awesome clients
+            </h3>
+            <div class="flex flex-wrap justify-center items-center sm:px-20 md:px-32">
+                <div class="xl:w-1/6 lg:w-1/5 md:w-1/3 sm:w-1/2 w-full"><img class="w-auto saturate-200 xl:w-[150px]"
+                        src="./images/logo-coinbase.png" alt=""></div>
+                <div class="xl:w-1/6 lg:w-1/5 md:w-1/3 sm:w-1/2 w-full"><img class="w-auto saturate-200 xl:w-[150px]"
+                        src="./images/logo-spotify.png" alt=""></div>
+                <div class="xl:w-1/6 lg:w-1/5 md:w-1/3 sm:w-1/2 w-full"><img class="w-auto saturate-200 xl:w-[150px]"
+                        src="./images/logo-pinterest.png" alt=""></div>
+                <div class="xl:w-1/6 lg:w-1/5 md:w-1/3 sm:w-1/2 w-full"><img class="w-auto saturate-200 xl:w-[150px]"
+                        src="./images/logo-google.png" alt=""></div>
+                <div class="xl:w-1/6 lg:w-1/5 md:w-1/3 sm:w-1/2 w-full"><img class="w-auto saturate-200 xl:w-[150px]"
+                        src="./images/logo-amazon.png" alt=""></div>
+                <div class="xl:w-1/6 lg:w-1/5 md:w-1/3 sm:w-1/2 w-full"><img class="w-auto saturate-200 xl:w-[150px]"
+                        src="./images/logo-netflix.png" alt=""></div>
+            </div>
+        </div>
+    </section>
+    <section class="pt-20 px-20">
+        <div class="container text-center  ">
+            <h5 class="text-blueGray font-bold">MY SKILLS</h5>
+            <h2 class="text-blueGray mt-5 text-5xl font-bold">What I do</h2>
+            <p class="text-gray-400 mt-5 font-semibold text-lg">Creating beautiful and functional web experiences is my
+                forte. Using the latest technologies and best practices, I design and build websites that captivate and
+                engage users.</p>
+        </div>
+        <div class="container services flex flex-wrap justify-center items-center text-center gap-28">
+            <div class="lg:w-1/4 md:w-1/3 w-full mt-5">
+                <i class="fa-solid border  text-white mb-5 rounded-full bg-darkGray size-12 pt-3 text-2xl fa-list"></i>
+                <h3 class="font-bold text-lg text-darkGray">Frontend Web Development:</h3>
+                <p class="text-gray-400 mt-5 font-semibold ">I specialize in creating responsive and intuitive mobile
+                    apps that work seamlessly across iOS & Android devices. From concept to deployment, I handle every
+                    stage of the development process.</p>
+            </div>
+            <div class="lg:w-1/4 md:w-1/3 w-full mt-5">
+                <i
+                    class="fa-solid border  text-white mb-5 rounded-full bg-darkGray size-12 pt-3 text-2xl fa-fingerprint"></i>
+                <h3 class="font-bold text-lg text-darkGray">Mobile App Development</h3>
+                <p class="text-gray-400 mt-5 font-semibold ">I specialize in creating responsive and intuitive mobile
+                    apps that work seamlessly across iOS & Android devices. From concept to deployment, I handle every
+                    stage of the development process.</p>
+            </div>
+            <div class="lg:w-1/4 md:w-1/3 w-full mt-5">
+                <i
+                    class="fa-brands border  text-white mb-5 rounded-full bg-darkGray size-12 pt-3 text-2xl fa-sketch"></i>
+                <h3 class="font-bold text-lg text-darkGray">Technology Stack</h3>
+                <p class="text-gray-400 mt-5 font-semibold ">I'm well-versed in the industry's most popular frontend
+                    technologies, including HTML5, CSS3, JavaScript, and frameworks like React and React Native.</p>
+            </div>
+            <div class="lg:w-1/4 md:w-1/3 w-full mt-5">
+                <i
+                    class="fa-solid border  text-white mb-5 rounded-full bg-darkGray size-12 pt-3 text-2xl fa-hashtag"></i>
+                <h3 class="font-bold text-lg text-darkGray">Web Optimization</h3>
+                <p class="text-gray-400 mt-5 font-semibold ">Performance matters. I optimize websites and apps for
+                    speed, ensuring your users enjoy a fast and responsive experience, which in turn boosts user
+                    satisfaction and SEO rankings.</p>
+            </div>
+            <div class="lg:w-1/4 md:w-1/3 w-full mt-5">
+                <i class="fa-solid border  text-white mb-5 rounded-full bg-darkGray size-12 pt-3 text-2xl fa-eye"></i>
+                <h3 class="font-bold text-lg text-darkGray">User-Centric Design</h3>
+                <p class="text-gray-400 mt-5 font-semibold ">My development goes hand-in-hand with an eye for design. I
+                    create user interfaces that are not only functional but also aesthetically pleasing, providing a
+                    seamless and enjoyable user journey.</p>
+            </div>
+            <div class="lg:w-1/4 md:w-1/3 w-full mt-5">
+                <i class="fa-solid border  text-white mb-5 rounded-full bg-darkGray size-12 pt-3 text-2xl fa-file"></i>
+                <h3 class="font-bold text-lg text-darkGray">Testing and Quality Assurance</h3>
+                <p class="text-gray-400 mt-5 font-semibold ">I rigorously test and debug applications to guarantee a
+                    bug-free and secure environment for users. Your peace of mind is as important to me as the
+                    functionality of your project.</p>
+            </div>
+        </div>
+    </section>
+    <section class="pt-20 px-20">
+        <div class="container text-center  ">
+            <h2 class="text-blueGray mt-5 text-5xl font-bold">My Projects</h2>
+            <p class="text-gray-400 mt-7 text-xl">Whether you have a mobile app idea that needs to come to life or a
+                <br> website that requires a facelift, I'm here to turn your digital dreams into <br>reality.
+            </p>
+        </div>
+        <div class="container flex flex-wrap justify-center items-center gap-10">
+            <div class="lg:w-1/5 md:w-1/3 sm:w-1/2 w-full mt-5">
+                <img class="w-full object-contain" src="./images/blog-1.png" alt="">
+                <a href="#" class="font-bold text-xl text-darkGray block">Mobile App Devolpment</a>
+                <p class="text-gray-400 mt-5 font-semibold mb-7">Mobile app designed to help users discover and explore
+                    local
+                    restaurants and cuisines.</p>
+                <a href=""
+                    class="max-w-32 mt-10 text-white bg-darkGray text-sm font-semibold border border-transparent px-4 py-1 rounded-lg hover:shadow-lg hover:shadow-gray-900/20">SEE
+                    DETAILS</a>
+            </div>
+            <div class="lg:w-1/5 md:w-1/3 sm:w-1/2 w-full mt-5">
+                <img class="w-full object-contain" src="./images/blog2.png" alt="">
+                <a href="#" class="font-bold text-xl text-darkGray block">Landing Page Development</a>
+                <p class="text-gray-400 mt-5 font-semibold mb-7">Promotional landing page for a fitness website Summer
+                    Campaign. Form development included.</p>
+                <a href=""
+                    class="max-w-32 mt-10 text-white bg-darkGray text-sm font-semibold border border-transparent px-4 py-1 rounded-lg hover:shadow-lg hover:shadow-gray-900/20">SEE
+                    DETAILS</a>
+            </div>
+            <div class="lg:w-1/5 md:w-1/3 sm:w-1/2 w-full mt-5">
+                <img class="w-full object-contain" src="./images/blog3.png" alt="">
+                <a href="#" class="font-bold text-xl text-darkGray block">Mobile App Devolpment</a>
+                <p class="text-gray-400 mt-5 font-semibold mb-7">Mobile app designed to help users discover and explore
+                    local
+                    restaurants and cuisines.</p>
+                <a href=""
+                    class="max-w-32 mt-10 text-white bg-darkGray text-sm font-semibold border border-transparent px-4 py-1 rounded-lg hover:shadow-lg hover:shadow-gray-900/20">SEE
+                    DETAILS</a>
+            </div>
+            <div class="lg:w-1/5 md:w-1/3 sm:w-1/2 w-full mt-5">
+                <img class="w-full object-contain" src="./images/blog4.png" alt="">
+                <a href="#" class="font-bold text-xl text-darkGray block">E-commerce development</a>
+                <p class="text-gray-400 mt-5 font-semibold mb-7">Ecommerce website offering access to the latest and
+                    greatest gadgets and accessories.</p>
+                <a href=""
+                    class="max-w-32 mt-10 text-white bg-darkGray text-sm font-semibold border border-transparent px-4 py-1 rounded-lg hover:shadow-lg hover:shadow-gray-900/20">SEE
+                    DETAILS</a>
+            </div>
+            <div class="lg:w-1/5 md:w-1/3 sm:w-1/2 w-full mt-5">
+                <img class="w-full object-contain" src="./images/blog-1.png" alt="">
+                <a href="#" class="font-bold text-xl text-darkGray block">Mobile App Devolpment</a>
+                <p class="text-gray-400 mt-5 font-semibold mb-7">Mobile app designed to help users discover and explore
+                    local
+                    restaurants and cuisines.</p>
+                <a href=""
+                    class="max-w-32 mt-10 text-white bg-darkGray text-sm font-semibold border border-transparent px-4 py-1 rounded-lg hover:shadow-lg hover:shadow-gray-900/20">SEE
+                    DETAILS</a>
+            </div>
+            <div class="lg:w-1/5 md:w-1/3 sm:w-1/2 w-full mt-5">
+                <img class="w-full object-contain" src="./images/blog2.png" alt="">
+                <a href="#" class="font-bold text-xl text-darkGray block">Landing Page Development</a>
+                <p class="text-gray-400 mt-5 font-semibold mb-7">Promotional landing page for a fitness website Summer
+                    Campaign. Form development included.</p>
+                <a href=""
+                    class="max-w-32 mt-10 text-white bg-darkGray text-sm font-semibold border border-transparent px-4 py-1 rounded-lg hover:shadow-lg hover:shadow-gray-900/20">SEE
+                    DETAILS</a>
+            </div>
+            <div class="lg:w-1/5 md:w-1/3 sm:w-1/2 w-full mt-5">
+                <img class="w-full object-contain" src="./images/blog3.png" alt="">
+                <a href="#" class="font-bold text-xl text-darkGray block">Mobile App Devolpment</a>
+                <p class="text-gray-400 mt-5 font-semibold mb-7">Mobile app designed to help users discover and explore
+                    local
+                    restaurants and cuisines.</p>
+                <a href=""
+                    class="max-w-32 mt-10 text-white bg-darkGray text-sm font-semibold border border-transparent px-4 py-1 rounded-lg hover:shadow-lg hover:shadow-gray-900/20">SEE
+                    DETAILS</a>
+            </div>
+            <div class="lg:w-1/5 md:w-1/3 sm:w-1/2 w-full mt-5">
+                <img class="w-full object-contain" src="./images/blog4.png" alt="">
+                <a href="#" class="font-bold text-xl text-darkGray block">E-commerce development</a>
+                <p class="text-gray-400 mt-5 font-semibold mb-7">Ecommerce website offering access to the latest and
+                    greatest gadgets and accessories.</p>
+                <a href=""
+                    class="max-w-32 mt-10 text-white bg-darkGray text-sm font-semibold border border-transparent px-4 py-1 rounded-lg hover:shadow-lg hover:shadow-gray-900/20">SEE
+                    DETAILS</a>
+            </div>
+        </div>
+    </section>
+    <section class="pt-32 px-20 md:px-32">
+        <div class="container flex flex-wrap justify-center items-center ">
+            <div class="w-full md:w-1/2">
+                <h2 class="font-bold text-4xl text-darkGray">My Resume</h2>
+                <p class="text-gray-400 mt-5 font-semibold mb-7">Highly skilled and creative Web Developer with 5+ years
+                    of
+                    <br> experience in crafting visually stunning and functionally robust
+                    <br>websites and web applications.
+                </p>
+                <a href=""
+                    class=" text-darkGray text-xs font-bold mr-4 hover:bg-[#E8E8E8] duration-400 border border-transparent px-4 py-2 rounded-lg"><span
+                        class="font-bold text-xs">VIEW MORE</span><i
+                        class="fa-solid fa-arrow-right text-sm font-bold ms-3 "></i></a>
+            </div>
+            <div class="w-full md:w-1/2  ps-0 md:ps-20 lg:ps-32">
+                <div class="flex mt-7">
+                    <i
+                        class="fa-solid text-white border bg-darkGray rounded-xl shrink-0 size-12 text-xl text-center pt-3 fa-signal"></i>
+                    <p class="ms-5 text-gray-400 font-semibold ">Bachelor of Science in Computer Science</p>
+                </div>
+                <div class="flex mt-7">
+                    <i
+                        class="fa-solid text-white border bg-darkGray rounded-xl shrink-0 size-12 text-xl text-center pt-3 fa-puzzle-piece"></i>
+                    <p class="ms-5 text-gray-400 font-semibold">Certified Web Developer</p>
+                </div>
+                <div class="flex mt-7">
+                    <i
+                        class="fa-solid text-white border bg-darkGray rounded-xl shrink-0 size-12 text-xl text-center pt-3 fa-arrow-pointer"></i>
+                    <p class="ms-5 text-gray-400 font-semibold">Frontend Framework Proficiency Certification</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="pt-36 ">
+        <div class="container text-center px-20">
+            <h2 class="text-blueGray mt-5 text-4xl font-bold">What Clients Say</h2>
+            <p class="text-gray-400 mt-7 text-xl">Discover what clients have to say about their experiences working
+                <br>with me. My client's satisfaction is my greatest achievement!
+            </p>
+        </div>
+        <div class="pt-32 flex flex-wrap justify-center items-center ps-20 xl:ps-80 lg:ps-32">
+            <div class="lg:w-1/2 w-full">
+                <h2 class="font-bold text-3xl text-darkGray">Mobile App <br>Development</h2>
+                <p class="text-gray-400 mt-7 text-sm font-semibold">I had the pleasure of working with Lily on a
+                    critical web <br>development project, and I can confidently say that <br>their expertise and
+                    professionalism exceeded my <br>expectations.</p>
+                <h4 class="font-bold text-darkGray">Michael - Technical Manager</h4>
+                <span class="text-gray-400 mt-3 text-sm font-semibold">Marketing @ APPLE INC.</span>
+                <div class="flex gap-5 mt-5 imagesCollection">
+                    <a><img class="size-9 border border-transparent rounded-md opacity-45" src="./images/avatar1.jpg" alt=""></a>
+                    <a><img class="size-9 border border-transparent rounded-md opacity-45" src="./images/avatar2.jpg" alt=""></a>
+                    <a><img class="size-9 border border-transparent rounded-md" src="./images/avatar3.jpg" alt=""></a>
+                </div>
+            </div>
+            <div class="lg:w-1/2 w-full"><img id="choosenImage"
+                    class="object-cover border border-transparent rounded-xl md:size-80 size-44 mt-5 lg:mt-0"
+                    src="./images/avatar3.jpg" alt=""></div>
+        </div>
+    </section>
+    <section class="pt-48">
+        <div class="text-center mb-20 px-20">
+            <span class="text-gray-400 mt-3 text-sm font-bold">POPULAR CLIENTS</span>
+            <h2 class="text-blueGray text-4xl font-bold">Trusted by over 10,000+ <br>clients</h2>
+        </div>
+        <div class="px-20 ">
+            <div class="flex flex-wrap justify-center items-center sm:px-20 md:px-40 ">
+                <div class="xl:w-1/6 lg:w-1/5 md:w-1/3 sm:w-1/2 w-full"><img class="w-auto saturate-0 xl:w-[150px]"
+                        src="./images/logo-coinbase.png" alt=""></div>
+                <div class="xl:w-1/6 lg:w-1/5 md:w-1/3 sm:w-1/2 w-full"><img class="w-auto saturate-0 xl:w-[150px]"
+                        src="./images/logo-spotify.png" alt=""></div>
+                <div class="xl:w-1/6 lg:w-1/5 md:w-1/3 sm:w-1/2 w-full"><img class="w-auto saturate-0 xl:w-[150px]"
+                        src="./images/logo-pinterest.png" alt=""></div>
+                <div class="xl:w-1/6 lg:w-1/5 md:w-1/3 sm:w-1/2 w-full"><img class="w-auto saturate-0 xl:w-[150px]"
+                        src="./images/logo-google.png" alt=""></div>
+                <div class="xl:w-1/6 lg:w-1/5 md:w-1/3 sm:w-1/2 w-full"><img class="w-auto saturate-0 xl:w-[150px]"
+                        src="./images/logo-amazon.png" alt=""></div>
+                <div class="xl:w-1/6 lg:w-1/5 md:w-1/3 sm:w-1/2 w-full"><img class="w-auto saturate-0 xl:w-[150px]"
+                        src="./images/logo-netflix.png" alt=""></div>
+            </div>
+        </div>
+    </section>
+    <section class="pt-32">
+        <div class="container text-center mb-20">
+            <h1 class="text-5xl text-blueGray font-bold">Contact Us</h1>
+            <p class="text-gray-400 mt-7 text-lg font-semibold">Ready to get started? Feel free to reach out through the
+                <br>contact form, and let's embark on a journey of innovation and <br>success.
+            </p>
+        </div>
+        <div
+            class="container w-[80%] mx-auto p-4 md:p-10 flex flex-col md:flex-row gap-8 contactForm border rounded-xl border-transparent">
+            <div class="w-full md:w-1/2 bg-darkGray text-white border rounded-xl">
+                <div class="pt-10 md:pt-20 px-6 md:px-16 pb-10 md:pb-40">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-5">Contact Information</h2>
+                    <p class="text-gray-400 font-semibold mb-10">Fill up the form and our Team will get back to you
+                        within 24hours.</p>
+                    <div class="flex mb-5">
+                        <i class="fa-solid text-xl fa-phone"></i>
+                        <h3 class="font-bold ms-5">+1(424) 535 3523</h3>
+                    </div>
+                    <div class="flex mb-5">
+                        <i class="fa-solid text-xl fa-envelope"></i>
+                        <h3 class="font-bold ms-5">hello@mail.com</h3>
+                    </div>
+                    <div class="flex mb-5">
+                        <i class="fa-solid text-xl fa-ticket"></i>
+                        <h3 class="font-bold ms-5">Open Support Ticket</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="w-full md:w-1/2">
+                <form action="https://fabform.io/f/{form-id}" method="post" class="p-4 md:p-10">
+                    <div class="flex flex-wrap -mx-3 mb-6 ">
+                        <div class="w-full md:w-1/2 px-3 mb-6 md:mb-0">
+                            <label class="block uppercase tracking-wide text-[#708A97] text-xs font-semibold mb-2"
+                                for="grid-first-name">
+                                First Name
+                            </label>
+                            <input
+                                class="appearance-none block w-full  text-gray-700 border border-gray-300  border-b-1 border-t-0 border-s-0 border-e-0  py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white"
+                                id="grid-first-name" type="text" placeholder="eg.Lucas">
+                        </div>
+                        <div class="w-full md:w-1/2 px-3">
+                            <label class="block uppercase tracking-wide text-[#708A97] text-xs font-semibold mb-2"
+                                for="grid-last-name">
+                                Last Name
+                            </label>
+                            <input
+                                class="appearance-none block w-full text-gray-700 border border-gray-300  border-b-1 border-t-0 border-s-0 border-e-0  py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white"
+                                id="grid-last-name" type="text" placeholder="eg.Jones">
+                        </div>
+                        <div class="w-full md:w-1/2 px-3">
+                            <label class="block uppercase tracking-wide text-[#708A97] text-xs font-semibold mb-2"
+                                for="grid-last-name">
+                                What are you interested on?
+                            </label>
+                            <div class="flex flex-wrap 2xl:flex-nowrap gap-4 pt-4 optionsGroup w-full">
+                                <div class="flex flex-row-reverse group ">
+                                    <label class="block uppercase  tracking-wide text-gray-600 text-sm  ps-2 pt-2.5"
+                                        for="1stOption">Design</label>
+                                    <span
+                                        class="group-hover:bg-gray-200 border border-transparent rounded-full size-10 p-2.5">
+                                        <input type="radio" name="options" checked class="accent-black size-5 "
+                                            id="1stOption"></span>
+                                </div>
+                                <div class="flex flex-row-reverse group">
+                                    <label class="block uppercase  tracking-wide text-gray-600 text-sm  ps-2 pt-2.5"
+                                        for="secOption">Development</label>
+                                    <span
+                                        class="group-hover:bg-gray-200 border border-transparent rounded-full size-10 p-2.5"><input
+                                            type="radio" name="options" class="accent-black size-5 "
+                                            id="secOption"></span>
+                                </div>
+                                <div class="flex flex-row-reverse group">
+                                    <label class="block uppercase  tracking-wide text-gray-600 text-sm pt-2.5 ps-2"
+                                        for="thirdOption">Support</label>
+                                    <span
+                                        class="group-hover:bg-gray-200 border border-transparent rounded-full size-10 p-2.5">
+                                        <input type="radio" name="options" class="accent-black size-5 "
+                                            id="thirdOption"></span>
+                                </div>
+                                <div class="flex flex-row-reverse group">
+                                    <label class="block uppercase  tracking-wide text-gray-600 text-sm pt-2.5 ps-2"
+                                        for="fourthOption">Other</label>
+                                    <span
+                                        class="group-hover:bg-gray-200 border border-transparent rounded-full size-10 p-2.5">
+                                        <input type="radio" name="options" class="accent-black size-5 "
+                                            id="fourthOption"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap -mx-3 mb-6">
+                        <div class="w-full px-3">
+                            <label class="block uppercase tracking-wide text-[#708A97] text-xs font-semibold mb-2"
+                                for="grid-password">
+                                Email Address
+                            </label>
+                            <input
+                                class="appearance-none block w-full  text-gray-700 border  border-gray-300  border-b-1 border-t-0 border-s-0 border-e-0  py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white"
+                                id="grid-email" type="email" placeholder="eg.lucas@mail.com">
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap -mx-3 mb-6">
+                        <div class="w-full px-3">
+                            <label class="block uppercase tracking-wide text-[#708A97] text-xs font-semibold mb-2"
+                                for="grid-password">
+                                Your Message
+                            </label>
+                            <textarea rows="5"
+                                class="appearance-none resize-none block w-full text-gray-700 border  border-gray-300  border-b-1 border-t-0 border-s-0 border-e-0  py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white"></textarea>
+                        </div>
+                        <div class="flex justify-end w-full px-3">
+                            <a href=""
+                                class="text-white bg-darkGray text-sm font-bold border border-transparent px-4 py-2 rounded-lg hover:shadow-lg hover:shadow-gray-900/20">Send
+                                Message</a>
+                        </div>
+
+                    </div>
+            </div>
+
+            </form>
+        </div>
+        </div>
+    </section>
+    <footer class="pt-80 w-[80%] mx-auto">
+        <div class="container inset-shadow-sm py-6 flex justify-between md:flex-nowrap flex-wrap gap-6">
+            <h5 class="text-gray-500 font-semibold">© 2025 Made with Material Tailwind by Creative Tim.</h5>
+            <div class="flex ">
+                <span class="text-gray-500">Home</span>
+                <spa class="text-gray-500 ms-6">About Us</span>
+                    <span class="text-gray-500 ms-6">Blog</span>
+                    <span class="text-gray-500 ms-6">Sercvices</span>
+                    <a href=""
+                        class="text-white bg-darkGray text-sm ms-6 font-bold border border-transparent px-4 py-2 rounded-lg hover:shadow-lg hover:shadow-gray-900/20">Subscribe</a>
+            </div>
+        </div>
+    </footer>
+    <script src="./src/js/input.js"></script>
+</body>
+
+</html>
